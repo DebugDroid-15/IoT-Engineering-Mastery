@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="Assets/Banners/IoT_Engineering_Mastery_Banner.png" 
+       alt="IoT Engineering Mastery Banner"
+       width="100%">
+</p>
+
 # 🌐 IoT Masterclass: From Zero to Professional IoT Engineer
 
 <p align="center">
