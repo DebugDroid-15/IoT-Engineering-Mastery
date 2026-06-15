@@ -1,0 +1,87 @@
+# ==========================
+# IoT Masterclass .gitignore
+# ==========================
+
+# Operating System Files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE Settings
+.vscode/
+.idea/
+*.code-workspace
+
+# Arduino
+*.ino.bootloader
+*.ino.with_bootloader.hex
+*.hex
+*.elf
+*.bin
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+env/
+
+# Raspberry Pi
+*.img
+*.iso
+
+# C/C++ Build Files
+*.o
+*.obj
+*.exe
+*.out
+*.a
+*.so
+
+# Node.js Dashboards
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Logs
+*.log
+
+# Temporary Files
+*.tmp
+*.temp
+*.bak
+
+# Database Files
+*.db
+*.sqlite
+*.sqlite3
+
+# Cloud Credentials
+*.pem
+*.key
+*.crt
+secrets.json
+firebase_config.json
+aws_credentials.json
+
+# Archives
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# Generated Data
+data/
+output/
+build/
+
+# Testing Files
+coverage/
+test-results/

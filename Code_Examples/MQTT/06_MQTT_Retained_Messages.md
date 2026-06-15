@@ -1,0 +1,21 @@
+# MQTT Retained Messages
+
+```python
+import paho.mqtt.client as mqtt
+
+client = mqtt.Client()
+
+client.connect(
+    "broker.hivemq.com",
+    1883,
+    60
+)
+
+client.publish(
+    "home/status",
+    "Device Online",
+    retain=True
+)
+
+print("Retained message sent")
+```
